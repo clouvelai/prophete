@@ -2,6 +2,13 @@
 
 A production-ready application for streaming real-time market data from Kalshi via WebSockets. Built with FastAPI backend and React frontend.
 
+## 🤖 For Coding Agents
+
+- **[Quick Context](.agent/CONTEXT.md)** - Start here for project overview
+- **[Architecture](.agent/ARCHITECTURE.md)** - System design and data flow
+- **[Workflows](.agent/WORKFLOWS.md)** - Common development tasks
+- **[Changelog](CHANGELOG.md)** - Version history and changes
+
 ## Architecture
 
 ```
