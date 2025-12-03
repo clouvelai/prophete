@@ -3,8 +3,8 @@ import logging
 import websockets
 import asyncio
 from typing import List, Optional, AsyncGenerator, Dict, Any
-from src.auth import Auth
-from src.config import Config
+from app.core.auth import Auth
+from app.core.config import Config
 
 logger = logging.getLogger(__name__)
 

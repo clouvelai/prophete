@@ -1,8 +1,8 @@
 import pytest
 import json
 from unittest.mock import AsyncMock, MagicMock, patch
-from src.client import KalshiWebSocketClient
-from src.auth import Auth
+from app.services.kalshi_client import KalshiWebSocketClient
+from app.core.auth import Auth
 
 @pytest.fixture
 def mock_auth():
